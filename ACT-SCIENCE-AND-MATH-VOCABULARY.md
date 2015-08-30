@@ -783,3 +783,585 @@ van der Waals' force	范德华力
 volatile	易挥发的
 
 zinc	锌 
+
+#BIOLOGY
+
+accumulation	积累
+
+adenine	腺嘌呤
+
+adequate	充分的
+
+aeration	通气
+
+aerobic respiration	有氧呼吸
+
+alga (algae)	藻类
+
+allele	等位基因
+
+amino acid	氨基酸
+
+Amphibia	两栖纲
+
+anaerobic	厌氧的
+
+angiosperm	被子植物
+
+Annelida	环节动物门
+
+apical meristem	顶端分生组织
+
+appendage	附属物,附肢
+
+aquatic	水生的
+
+arctic tundra	北极苔原
+
+arithmetical	算术的
+
+Arthropoda	节足动物
+
+artificial	人工的
+
+assortment	(染色体)分配
+
+atmospheric	大气的
+
+autosomal	常染色体的
+
+autotroph	自养生物
+
+baldness	谢顶,秃头
+
+bass	鲈鱼
+
+bile	胆汁
+
+biome	生物群落
+
+blastula	囊胚
+
+boreal taiga	寒带针叶林
+
+brine	海水
+
+cambrium	形成层
+
+carbon dioxide	二氧化碳
+
+catalyze	催化
+
+centipede	蜈蚣
+
+centrifuge	离心
+
+cerebellum	小脑
+
+cerebral cortex	大脑皮层
+
+chamber	室,腔
+
+characteristic	特征
+
+chicken pox	水痘
+
+chitin	几丁质
+
+chloroghyll	叶绿素
+
+chloroplast	叶绿体
+
+Choradata	脊索动物门
+
+chromatid	染色单体
+
+chromosome	染色体
+
+churn	搅拌
+
+circulatory system	循环系统
+
+class	纲
+
+codominant	共显性
+
+Coelenterata	腔肠动物门
+
+community	群落
+
+conditioning	条件反射
+
+conjugation	接合
+
+consumer	消费者
+
+crayfish	螯虾
+
+cross	杂交
+
+cultivate	种植
+
+cytochrome C	细胞色素C
+
+cytosine	胞嘧啶
+
+decomposer	分解者
+
+dehydration	脱水
+
+detoxify	解(毒),清除
+
+dicot	双子叶植物
+
+digestive tract	消化道
+
+disjunction	分离
+
+diversity	多样性
+
+dominant	显性的;显性性状
+
+dorsal	背部的
+
+earthworm	蚯蚓
+
+ectoderm	外胚层
+
+embryo	胚胎
+
+endoderm	内胚层
+
+endoplasmic reticulum (ER)	内质网
+
+enzyme	酶
+
+epidermis	表皮
+
+equilibrium	平衡
+
+erosion	腐蚀
+
+eutrophication	营养性生长过度,富营养化
+
+evaporate	蒸发
+
+excessive	过度的
+
+excrement	粪便
+
+excretion	排泄物
+
+excretory	排泄的
+
+exhaustion	极度疲劳
+
+exponential	指数的
+
+extinction	灭绝
+
+facilitate	促进,推动
+
+family	(分类学里的)科
+
+fermentation	发酵
+
+fern	蕨类植物
+
+fertile	能生育的
+
+fertilize	受精,施肥
+
+flavin	核黄素
+
+fluctuate	变化,波动
+
+fungus (fungi)	真菌
+
+fusion	融合,聚变
+
+galactose	半乳糖
+
+gamete	配子
+
+gastrula	原肠胚
+
+genetic drift	遗传漂移
+
+genetics	遗传学
+
+genotype	基因型
+
+genus	(分类学里的)属
+
+geologic	地质的
+
+glucose	葡萄糖
+
+glycogen	糖原
+
+glycolysis	糖酵解
+
+grasshopper	蝗虫
+
+growth ring	年轮
+
+guanine	鸟嘌呤
+
+gymnosperm	裸子植物
+
+habituation	习惯化
+
+haploid	单倍体
+
+hawk	鹰,隼
+
+hay	干草(饲料)
+
+hemoglobin	血红蛋白
+
+heron	鹭
+
+heterotroph	异养生物
+
+heterozygous	杂合的
+
+homeostasis	体内平衡
+
+hoof	蹄
+
+hormone	激素
+
+hydrogen bond	氢键
+
+hydrolysis	水解
+
+imprinting	印记
+
+inbreeding	近亲繁殖
+
+incorporate	包含,合并
+
+inheritance	遗传
+
+insight	顿悟
+
+insulin	胰岛素
+
+intake	吸入
+
+interbreed	杂交
+
+intestine	肠
+
+ionization	电离
+
+kidney	肾
+
+kindom	界
+
+lactase	乳糖酵素
+
+lactic acid	乳酸
+
+lactos	乳糖
+
+layer	层
+
+legume	豆科植物
+
+lethal	致死的
+
+likely	可能的
+
+liver	肝
+
+lizard	蜥蜴
+
+lobster	龙虾
+
+locomotion	移动,运动
+
+lysosome	溶酶体
+
+mammal	哺乳动物
+
+mammalian	哺乳动物的
+
+maple	枫树
+
+measles	麻疹
+
+mechanically	机械地
+
+medulla oblongata	延髓
+
+meiosis	减数分裂
+
+mesoderm	中胚层
+
+mesophyll	叶肉
+
+metabolic	新陈代谢的
+
+methane	甲烷，沼气
+
+migrate	迁移,移居
+
+mineral	矿物质
+
+mitochondrion(mitochondria)	线粒体
+
+mitosis	有丝分裂
+
+Mollusca	软体动物门
+
+monera	原核生物界
+
+monocot	单子叶植物
+
+monosaccharide	单糖
+
+moss	苔藓
+
+moth	蛾
+
+multiple	多种的
+
+mutation	突变
+
+mutualistic	共生的
+
+nerve	神经
+
+nervous	神经的,紧张的
+
+neurotransmitter	神经递质
+
+niche	地方,位置
+
+nitrogen	氮
+
+nitrogen fixation	固氮作用
+
+nitrogenous base	含氮碱基(嘌呤,嘧啶等)
+
+nuclear membrane	核膜
+
+nucleotide	核苷酸
+
+nucleus (nuclei)	细胞核
+
+nutrient	营养物,营养的
+
+oak	橡树
+
+octopus	章鱼
+
+offspring	后代
+
+olfactory bulb	嗅球
+
+ominivore	杂食动物
+
+order	(分类学里的)目
+
+organell	细胞器
+
+oscillate	摆动，波动
+
+ovum (ova)	卵子
+
+oxidize	氧化
+
+oxygen	氧
+
+ozone	臭氧
+
+paramecium	草履虫
+
+parasite	寄生物
+
+parthenogenesis	单性生殖
+
+pasture	牧场
+
+pepsin	胃蛋白酶
+
+pepsinogen	胃蛋白酶原
+
+peptide bond	肽键
+
+peristalsis	蠕动
+
+phagocytosis	呑噬
+
+pheromone	外激素,信息素
+
+phloem	韧皮部
+
+phosphorus	磷
+
+phosphorylation	磷酸化
+
+photosynthesis	光合作用
+
+phylum	(分类学里的)门
+
+pine	松树
+
+pituitary gland	脑下垂体
+
+plasma membrane	细胞膜
+
+Platyhelminthes	扁形动物门
+
+pollinate	授粉
+
+polypeptide	多肽
+
+pond	池塘
+
+population	群体
+
+predation	捕食
+
+predominantly	大多,主要地
+
+predominate	主要的
+
+probability	概率
+
+producer	生产者
+
+progeny	后代
+
+prokaryote	原核生物
+
+proportion	比例
+
+protist	单细胞生物
+
+Protista	原生生物界
+
+purify	净化
+
+pyruvic acid	丙酮酸
+
+radial symmetry	辐射状对称
+
+recessive	隐性的
+
+release	释放
+
+reproductive	生殖的
+
+Reptilia	爬行纲
+
+respiration	呼吸
+
+respirometer	呼吸计
+
+ribosome	核糖体
+
+rupture	破裂
+
+salamander	火蜥蜴
+
+saturation	饱和
+
+scale	鳞
+
+secrete	分泌
+
+segregate	分离
+
+sex-linked	性连锁的
+
+shark	鲨鱼
+
+soybean	大豆
+
+speciation	物种的形成
+
+species	物种
+
+specimen	样品
+
+sperm	精子
+
+spermatogenesis	精子生成过程
+
+spider	蜘蛛
+
+Spongia	海绵动物门
+
+starch	淀粉
+
+stoma (stomata)	气孔,呼吸孔
+
+succession	连续
+
+sucrose	蔗糖
+
+sulfur dioxide	二氧化硫
+
+suspension	悬浮液
+
+synthesize	合成
+
+temperate	温和的,温带的
+
+terrestrial	陆生的
+
+tertiary	第三级的
+
+thymine	胸腺嘧啶
+
+thyroid gland	甲状腺
+
+trachea	气管
+
+trait	性状
+
+trample	踩
+
+transpiration	蒸腾作用
+
+trial and error	试错法,反复试验
+
+trophic level	营养级
+
+tropical savanna	热带稀树草原
+
+turbidity	紊乱
+
+uptake	吸收,摄取
+
+uracil	尿嘧啶
+
+urchin	海胆
+
+urea	尿素
+
+urinary bladder	膀胱
+
+urine	尿
+
+utilize	利用
+
+variation	变异
+
+vascular	维管的
+
+vertebrate	脊椎动物
+
+violet	蓝紫色
+
+whale	鲸鱼
+
+xylem	木质部
+
+zygote	合子，受精卵
+
+
